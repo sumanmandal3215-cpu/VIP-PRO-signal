@@ -1,1 +1,0 @@
-# VIP-PRO-signal
